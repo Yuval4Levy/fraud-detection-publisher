@@ -1,0 +1,11 @@
+{
+  "event": {
+    "id": "txn-12345678",
+    "userId": "user-987654",
+    "amount": 1500.50,
+    "currency": "USD",
+    "timestamp": "2026-02-15T19:35:00+02:00",
+    "type": "TRANSFER"
+  }
+}
+

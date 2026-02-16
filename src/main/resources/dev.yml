@@ -1,0 +1,6 @@
+rabbitUserName: guest
+rabbitPassword: guest
+rabbitHost: localhost
+rabbitPort: 5672
+rabbitVirtualHost: /
+rabbitExchange: fraud.detection
